@@ -1,0 +1,38 @@
+{
+ "clip": "week",
+ "seconds": 8.25,
+ "date": "2026-12-22",
+ "site": "v112",
+ "steps": [
+  {
+   "t": 0,
+   "what": "start",
+   "onScreen": "gramwise | ™ | Try Pro | Your week | ✨ | New: tap the ring. Ask Gramwise now knows your whole week, your list and your day. | See what's new | ✕ | Ask Gramwise | 3 free asks | this week | Ask Gramwise | Chicken stir fry on Wednesday | I've got chicken and peppers to use up | Make my week cheaper | All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | Aldi, 7 days | £44.56 | £0.44 under budget | £6.37 a day › | 2387 | / 2400 kcal | 179g | / 180g protein | 259g carbs | 66g fat | 25g fibre | / 30g | Breakfast | 5 min | Berry protein porridge | 578 | kcal | 43g | protein | About £1.17 | Recipe | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 1.38,
+   "what": "scrolled",
+   "onScreen": "Chicken stir fry on Wednesday | I've got chicken and peppers to use up | Make my week cheaper | All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | Aldi, 7 days | £44.56 | £0.44 under budget | £6.37 a day › | 2387 | / 2400 kcal | 179g | / 180g protein | 259g carbs | 66g fat | 25g fibre | / 30g | Breakfast | 5 min | Berry protein porridge | 578 | kcal | 43g | protein | About £1.17 | Recipe | Porridge oats | 75g | Semi-skimmed milk | 275ml | Whey protein powder | 30g | (1 scoop) | Frozen mixed berries | 100g | 70g | carbs | 13g | fat | 10g | fibre | Method | Put the oats and milk in a big microwaveable bowl (a big one stops it boiling over). | Cook this | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 3.17,
+   "what": "scrolled",
+   "onScreen": "All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | Berry protein porridge | 578 | kcal | 43g | protein | About £1.17 | Recipe | Porridge oats | 75g | Semi-skimmed milk | 275ml | Whey protein powder | 30g | (1 scoop) | Frozen mixed berries | 100g | 70g | carbs | 13g | fat | 10g | fibre | Method | Put the oats and milk in a big microwaveable bowl (a big one stops it boiling over). | Microwave on full for 1 minute 30, stir, then another 1 minute until thick and creamy. | Leave it to cool for a minute. Stirring the protein powder into very hot porridge makes it go lumpy. | Stir in the protein powder until smooth, adding a splash of milk if it's too thick. | Microwave the berries for 30 seconds to take the chill off and tip them on top. | Cook this | Ate it | Swap | Lunch | 15 min | batch ×4 | Garlic pork noodles | 751 | kcal | 56g | protein | About £1.69 | Recipe | Lean pork mince (5% fat) | 190g | Egg noodles (dried) | 85g | Stir fry vegetables | 215g | Soy sauce | 22ml | Ate it | Swap | Dinner | 20 min | batch ×4 | Chicken and tomato pasta | 912 | kcal | 78g | protein | About £2.07 | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 5.04,
+   "what": "scrolled",
+   "onScreen": "All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | Put the oats and milk in a big microwaveable bowl (a big one stops it boiling over). | Microwave on full for 1 minute 30, stir, then another 1 minute until thick and creamy. | Leave it to cool for a minute. Stirring the protein powder into very hot porridge makes it go lumpy. | Stir in the protein powder until smooth, adding a splash of milk if it's too thick. | Microwave the berries for 30 seconds to take the chill off and tip them on top. | Cook this | Ate it | Swap | Lunch | 15 min | batch ×4 | Garlic pork noodles | 751 | kcal | 56g | protein | About £1.69 | Recipe | Lean pork mince (5% fat) | 190g | Egg noodles (dried) | 85g | Stir fry vegetables | 215g | Soy sauce | 22ml | Garlic | 1 clove | Fresh ginger | 7g | Olive oil | 14ml | 74g | carbs | 25g | fat | 7g | fibre | Method | Cook the noodles in boiling water for 4 minutes, drain and rinse in cold water. | Fry the pork mince in a hot wok in the olive oil for 5 to 6 minutes, breaking it up, until browned and cooked through. | Cook this | Ate it | Swap | Dinner | 20 min | batch ×4 | Chicken and tomato pasta | 912 | kcal | 78g | protein | About £2.07 | Recipe | Chicken breast fillets | 220g | Pasta (dry) | 115g | Passata | 200g | Spinach | 40g | Garlic | 1 clove | Reduced fat cheddar | 26g | Olive oil | 13ml | 96g | 22g | 7g | Ate it | Swap | Treat | 0 min | Digestives with a cuppa | 146 | kcal | 2g | protein | About £0.04 | Recipe | Digestive biscuits | 2 biscuits | 19g | carbs | 6g | fat | 1g | fibre | Method | Ate it | Swap | Log | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 6.83,
+   "what": "tapped [data-act=\"day\"][data-val=\"1\"]",
+   "onScreen": "All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | Spoon the yoghurt into a bowl. | Microwave the berries for 30 to 40 seconds so they thaw and go juicy. | Spoon the berries over the yoghurt, then add the granola last so it stays crunchy. | Drizzle over the honey. | Cook this | Ate it | Swap | Lunch | 15 min | batch ×4 | Garlic pork noodles | 795 | kcal | 57g | protein | About £1.75 | Recipe | Lean pork mince (5% fat) | 185g | Egg noodles (dried) | 95g | Stir fry vegetables | 230g | Soy sauce | 23ml | Garlic | 2 cloves | Fresh ginger | 8g | Olive oil | 15ml | 82g | carbs | 26g | fat | 8g | fibre | Method | Cook the noodles in boiling water for 4 minutes, drain and rinse in cold water. | Fry the pork mince in a hot wok in the olive oil for 5 to 6 minutes, breaking it up, until browned and cooked through. | Cook this | Ate it | Swap | Dinner | 20 min | batch ×4 | Chicken and tomato pasta | 988 | kcal | 80g | protein | About £2.11 | Recipe | Chicken breast fillets | 210g | Pasta (dry) | 125g | Passata | 215g | Spinach | 45g | Garlic | 1 clove | Reduced fat cheddar | 35g | Olive oil | 15ml | Ate it | Swap | Log | Log extra | Diary | Next: Thu 24 › | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 8.25,
+   "what": "tapped [data-act=\"day\"][data-val=\"2\"]",
+   "onScreen": "All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | Put the oats and milk in a big microwaveable bowl (a big one stops it boiling over). | Microwave on full for 1 minute 30, stir, then another 1 minute until thick and creamy. | Leave it to cool for a minute. Stirring the protein powder into very hot porridge makes it go lumpy. | Stir in the protein powder until smooth, adding a splash of milk if it's too thick. | Microwave the berries for 30 seconds to take the chill off and tip them on top. | Cook this | Ate it | Swap | Lunch | 15 min | batch ×4 | Garlic pork noodles | 762 | kcal | 57g | protein | About £1.71 | Recipe | Lean pork mince (5% fat) | 190g | Egg noodles (dried) | 90g | Stir fry vegetables | 220g | Soy sauce | 22ml | Garlic | 1 clove | Fresh ginger | 7g | Olive oil | 13ml | 78g | carbs | 24g | fat | 8g | fibre | Method | Cook the noodles in boiling water for 4 minutes, drain and rinse in cold water. | Fry the pork mince in a hot wok in the olive oil for 5 to 6 minutes, breaking it up, until browned and cooked through. | Cook this | Ate it | Swap | Dinner | 20 min | batch ×4 | Chicken and tomato pasta | 899 | kcal | 78g | protein | About £2.06 | Recipe | Chicken breast fillets | 220g | Pasta (dry) | 115g | Passata | 205g | Spinach | 40g | Garlic | 1 clove | Reduced fat cheddar | 24g | Olive oil | 12ml | 96g | 21g | 7g | Ate it | Swap | Treat | 1 min | A few squares of milk chocolate | 159 | kcal | 2g | protein | About £0.18 | Recipe | Milk chocolate | 30g | 17g | carbs | 9g | fat | 1g | fibre | Ate it | Swap | Today | Meals | Ask | Diary | Shopping"
+  }
+ ]
+}

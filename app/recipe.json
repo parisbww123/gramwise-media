@@ -1,0 +1,18 @@
+{
+ "clip": "recipe",
+ "seconds": 3.5,
+ "date": "2026-12-22",
+ "site": "v112",
+ "steps": [
+  {
+   "t": 0,
+   "what": "start",
+   "onScreen": "All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | 578 | kcal | 43g | protein | About £1.17 | Recipe | Porridge oats | 75g | Semi-skimmed milk | 275ml | Whey protein powder | 30g | (1 scoop) | Frozen mixed berries | 100g | 70g | carbs | 13g | fat | 10g | fibre | Method | Put the oats and milk in a big microwaveable bowl (a big one stops it boiling over). | Microwave on full for 1 minute 30, stir, then another 1 minute until thick and creamy. | Leave it to cool for a minute. Stirring the protein powder into very hot porridge makes it go lumpy. | Stir in the protein powder until smooth, adding a splash of milk if it's too thick. | Microwave the berries for 30 seconds to take the chill off and tip them on top. | Cook this | Ate it | Swap | Lunch | 15 min | batch ×4 | Garlic pork noodles | 751 | kcal | 56g | protein | About £1.69 | Recipe | Lean pork mince (5% fat) | 190g | Egg noodles (dried) | 85g | Stir fry vegetables | 215g | Soy sauce | 22ml | Ate it | Swap | Dinner | 20 min | batch ×4 | Chicken and tomato pasta | 912 | kcal | 78g | protein | About £2.07 | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 2.71,
+   "what": "tapped [data-act=\"cook\"]",
+   "onScreen": "All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | 578 | kcal | 43g | protein | About £1.17 | Recipe | Porridge oats | 75g | Semi-skimmed milk | 275ml | Whey protein powder | 30g | (1 scoop) | Frozen mixed berries | 100g | 70g | carbs | 13g | fat | 10g | fibre | Method | Put the oats and milk in a big microwaveable bowl (a big one stops it boiling over). | Microwave on full for 1 minute 30, stir, then another 1 minute until thick and creamy. | Leave it to cool for a minute. Stirring the protein powder into very hot porridge makes it go lumpy. | Stir in the protein powder until smooth, adding a splash of milk if it's too thick. | Microwave the berries for 30 seconds to take the chill off and tip them on top. | Cook this | Ate it | Swap | Lunch | 15 min | batch ×4 | Garlic pork noodles | 751 | kcal | 56g | protein | About £1.69 | Recipe | Lean pork mince (5% fat) | 190g | Egg noodles (dried) | 85g | Stir fry vegetables | 215g | Soy sauce | 22ml | Ate it | Swap | Dinner | 20 min | batch ×4 | Chicken and tomato pasta | 912 | kcal | 78g | protein | About £2.07 | Today | Meals | Ask | Diary | Shopping | Breakfast | Berry protein porridge | Ask | Weigh out | Porridge oats | 75g | Semi-skimmed milk | 275ml | Whey protein powder | 30g (1 scoop) | Frozen mixed berries | 100g | Start cooking"
+  }
+ ]
+}

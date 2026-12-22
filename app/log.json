@@ -1,0 +1,33 @@
+{
+ "clip": "log",
+ "seconds": 6.79,
+ "date": "2026-12-22",
+ "site": "v112",
+ "steps": [
+  {
+   "t": 0,
+   "what": "start",
+   "onScreen": "gramwise | ™ | Try Pro | Today | Tuesday 22 December | 2,400 | kcal left of 2,400 | Protein | 0 | /180g | Carbs | 0 | /259g | Fat | 0 | /66g | Fibre | 0g | / 30g | Had your lunch? | Tap Ate it when you have. That's all logging is. | Garlic pork noodles | Ate it | Not now | Had something else? Type what you ate | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 1.08,
+   "what": "scrolled",
+   "onScreen": "gramwise | ™ | Try Pro | Today | Tuesday 22 December | 2,400 | kcal left of 2,400 | Protein | 0 | /180g | Carbs | 0 | /259g | Fat | 0 | /66g | Fibre | 0g | / 30g | Had your lunch? | Tap Ate it when you have. That's all logging is. | Garlic pork noodles | Ate it | Not now | Had something else? Type what you ate | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 1.67,
+   "what": "scrolled",
+   "onScreen": "Protein | 0 | /180g | Carbs | 0 | /259g | Fat | 0 | /66g | Fibre | 0g | / 30g | Had your lunch? | Tap Ate it when you have. That's all logging is. | Garlic pork noodles | Ate it | Not now | Had something else? Type what you ate | Scan | Search | Recent | Quick add | What's in free Gramwise | Free plans now include 10 meal swaps and 3 fresh weeks of meals each week. Changing your targets or details is always free, and so is everything else you use now. Pro has no limits. | Got it | See Pro | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 2.88,
+   "what": "tapped button:visible:has-text(\"Quick add\")",
+   "onScreen": "Protein | 0 | /180g | Carbs | 0 | /259g | Fat | 0 | /66g | Fibre | 0g | / 30g | Had your lunch? | Tap Ate it when you have. That's all logging is. | Garlic pork noodles | Ate it | Not now | Had something else? Type what you ate | Scan | Search | Recent | Quick add | What's in free Gramwise | Free plans now include 10 meal swaps and 3 fresh weeks of meals each week. Changing your targets or details is always free, and so is everything else you use now. Pro has no limits. | Got it | See Pro | Today | Meals | Ask | Diary | Shopping | Add to lunch | Meal | Scan a barcode | Search | Or type what you ate | Describe what you ate | Find | Import a recipe | Your favourites live here. | Foods you log show up here next time. | Create a food from a label | Create a meal | Quick add | What was it? | kcal"
+  },
+  {
+   "t": 6.79,
+   "what": "tapped [data-act=\"qa-log\"]",
+   "onScreen": "Protein | 40 | /180g | Carbs | 0 | /259g | Fat | 0 | /66g | Fibre | 0g | / 30g | Next up | Berry protein porridge | Breakfast · 578 kcal · 43g protein | Ate it | See meal | Had something extra today? | No problem. We can trim the rest of today's planned meals a little. | Rebalance my day | Ask Gramwise | No thanks | Scan | Search | Recent | Quick add | What's in free Gramwise | Free plans now include 10 meal swaps and 3 fresh weeks of meals each week. Changing your targets or details is always free, and so is everything else you use now. Pro has no limits. | Today | Meals | Ask | Diary | Shopping"
+  }
+ ]
+}

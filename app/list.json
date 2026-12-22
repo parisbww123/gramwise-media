@@ -1,0 +1,43 @@
+{
+ "clip": "list",
+ "seconds": 8.88,
+ "date": "2026-12-22",
+ "site": "v112",
+ "steps": [
+  {
+   "t": 0,
+   "what": "start",
+   "onScreen": "gramwise | ™ | Try Pro | Shopping list | 0 of 24 in the basket | Your shop this week | £44.56 | about, at Aldi | Prices are estimates and may vary in store. | Lowest estimate | Aldi | £44.56 | checked 14 Dec | Lidl | £45.00 | checked Nov | Tesco | £50.19 | checked 14 Dec | Sainsbury's | £52.42 | checked 14 Dec | M&S | £64.41 | checked 14 Dec | Pro could take about £2.44 off this week's shop | by splitting your list between Aldi and Tesco instead of Aldi alone. If your weeks are like this one, that's about £10.57 a month, more than Pro costs. | Worked out from your own list. Prices are estimates and may vary in store. | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 2.08,
+   "what": "scrolled",
+   "onScreen": "Share list | Scan a receipt | Every 15 receipts earns a free month of Pro. | GRAMWISE | Aldi, 7 days | Meat, fish and protein | Lean pork mince (5% fat) | 2 × 500g | (you need 750g, 250g spare) | Freeze the spare? | £3.98 | Chicken breast fillets | 1kg | (you need 870g) | Freeze the spare? | £6.49 | Tuna chunks in spring water | 4 tins | (you need 370g) | £2.60 | White fish fillets (frozen) | 2 × 520g | (you need 880g, 165g spare) | £4.46 | Dairy and eggs | Semi-skimmed milk | 4 pints | (you need 1.1L, 1167ml spare) | £1.60 | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 2.96,
+   "what": "tapped [data-act=\"tick\"][data-val=\"pork_mince\"]",
+   "onScreen": "Share list | Scan a receipt | Every 15 receipts earns a free month of Pro. | GRAMWISE | Aldi, 7 days | Meat, fish and protein | ✓ | Lean pork mince (5% fat) | 2 × 500g | (you need 750g, 250g spare) | Freeze the spare? | £3.98 | Chicken breast fillets | 1kg | (you need 870g) | Freeze the spare? | £6.49 | Tuna chunks in spring water | 4 tins | (you need 370g) | £2.60 | White fish fillets (frozen) | 2 × 520g | (you need 880g, 165g spare) | £4.46 | Dairy and eggs | Semi-skimmed milk | 4 pints | (you need 1.1L, 1167ml spare) | £1.60 | Reduced fat cheddar | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 3.83,
+   "what": "tapped [data-act=\"tick\"][data-val=\"chicken_breast\"]",
+   "onScreen": "Share list | Scan a receipt | Every 15 receipts earns a free month of Pro. | GRAMWISE | Aldi, 7 days | Meat, fish and protein | ✓ | Lean pork mince (5% fat) | 2 × 500g | (you need 750g, 250g spare) | Freeze the spare? | £3.98 | ✓ | Chicken breast fillets | 1kg | (you need 870g) | Freeze the spare? | £6.49 | Tuna chunks in spring water | 4 tins | (you need 370g) | £2.60 | White fish fillets (frozen) | 2 × 520g | (you need 880g, 165g spare) | £4.46 | Dairy and eggs | Semi-skimmed milk | 4 pints | (you need 1.1L, 1167ml spare) | £1.60 | Reduced fat cheddar | 400g | £2.45 | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 4.71,
+   "what": "tapped [data-act=\"tick\"][data-val=\"tuna\"]",
+   "onScreen": "Share list | Scan a receipt | Every 15 receipts earns a free month of Pro. | GRAMWISE | Aldi, 7 days | Meat, fish and protein | ✓ | Lean pork mince (5% fat) | 2 × 500g | (you need 750g, 250g spare) | Freeze the spare? | £3.98 | ✓ | Chicken breast fillets | 1kg | (you need 870g) | Freeze the spare? | £6.49 | ✓ | Tuna chunks in spring water | 4 tins | (you need 370g) | £2.60 | White fish fillets (frozen) | 2 × 520g | (you need 880g, 165g spare) | £4.46 | Dairy and eggs | Semi-skimmed milk | 4 pints | (you need 1.1L, 1167ml spare) | £1.60 | Reduced fat cheddar | 400g | £2.45 | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 6.29,
+   "what": "scrolled",
+   "onScreen": "Dairy and eggs | Semi-skimmed milk | 4 pints | (you need 1.1L, 1167ml spare) | £1.60 | Reduced fat cheddar | 400g | (you need 310g) | £2.45 | Fat-free Greek style yoghurt | 3 × 500g | (you need 1.1kg, 390g spare) | £2.22 | Rice, pasta, bread and potatoes | Porridge oats | 1kg | (you need 300g, 700g spare) | £0.85 | Egg noodles (dried) | 375g | (you need 360g) | £1.00 | Pasta (dry) | 2 × 500g | (you need 790g, 215g spare) | £0.56 | Granola | 500g | (you need 190g, 315g spare) | £0.99 | Potatoes | 2kg | (you need 1.4kg, 580g spare) | £1.32 | Vegetables | Stir fry vegetables | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 8.29,
+   "what": "scrolled",
+   "onScreen": "Vegetables | Stir fry vegetables | 3 × 320g | (you need 880g, 85g spare) | £2.07 | Garlic | 4 bulbs | (you need 57g, 143g spare) | £0.87 | Fresh ginger | 150g | (you need 29g, 121g spare) | £1.19 | Passata | 3 × 500g | (you need 1.4kg) | £1.35 | Spinach | 240g | (you need 170g, 75g spare) | £0.85 | Sweetcorn (tin, drained) | 2 × 1 tin | (you need 230g, 171g spare) | £0.76 | Frozen peas | 1kg | (you need 510g, 490g spare) | £1.21 | Fruit | Frozen mixed berries | 2 × 500g | (you need 870g, 135g spare) | £3.98 | Treats | Digestive biscuits | Today | Meals | Ask | Diary | Shopping"
+  }
+ ]
+}

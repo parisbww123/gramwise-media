@@ -1,0 +1,18 @@
+{
+ "clip": "build",
+ "seconds": 4.13,
+ "date": "2026-12-22",
+ "site": "v112",
+ "steps": [
+  {
+   "t": 0,
+   "what": "start",
+   "onScreen": "Tree nuts | Soya | Sesame | Celery | Mustard | Lupin | Sulphites | Our filters cover the UK's 14 main allergens, based on the usual ingredients of common UK versions of each food. Brands differ and we can't see \"may contain\" warnings, so if your allergy is severe, check every label. | Anything you won't eat? | Your kitchen | Full kitchen | No oven | Hob and microwave | Microwave | and a kettle | More choices | optional, you can set these later | Foods you love | Add | Your staples. We'll build more of your meals around them. | How flexible do you want your week? | Strict | Balanced | Relaxed | Your week: about 2,400 kcal and 180g protein a day, from about | £27 | at Aldi | ‹ Back | Build my plan"
+  },
+  {
+   "t": 4.13,
+   "what": "tapped [data-act=\"build\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Your week | Ask Gramwise | 3 free asks | this week | Ask Gramwise | Chicken stir fry on Wednesday | I've got chicken and peppers to use up | Make my week cheaper | All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | Aldi, 7 days | £43.96 | £1.04 under budget | £6.28 a day › | 2399 | / 2400 kcal | 177g | / 180g protein | 285g carbs | 54g fat | 33g fibre | / 30g | Breakfast | 5 min | Cinnamon and raisin protein porridge | 592 | kcal | 52g | protein | About £1.09 | Recipe | Porridge oats | 60g | Today | Meals | Ask | Diary | Shopping | Your first week is planned | Meals to your numbers and a priced shopping list. This is free, and it's staying free. | Thanks"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "clip": "targets",
+ "seconds": 9.04,
+ "date": "2026-12-22",
+ "site": "v112",
+ "steps": [
+  {
+   "t": 0,
+   "what": "start",
+   "onScreen": "gramwise | ™ | Try Pro | About you | Question 1 of 5. Takes 30 seconds. | Which best describes you? | We use it for the calorie maths, nothing else. | ♀ | Female | ♂ | Male | Estimates for healthy adults, not medical advice. If you're pregnant, have a medical condition or a history of disordered eating, speak to your GP first."
+  },
+  {
+   "t": 1.25,
+   "what": "tapped [data-field=\"sex\"][data-val=\"male\"]",
+   "onScreen": "gramwise | ™ | Try Pro | About you | Question 2 of 5. Takes 30 seconds. | How old are you? | Gramwise is for adults, 18 and over. | − | years | + | Next | ‹ Back | Estimates for healthy adults, not medical advice. If you're pregnant, have a medical condition or a history of disordered eating, speak to your GP first."
+  },
+  {
+   "t": 2.58,
+   "what": "tapped [data-act=\"obq\"][data-val=\"2\"]",
+   "onScreen": "gramwise | ™ | Try Pro | About you | Question 3 of 5. Takes 30 seconds. | Your height and weight | Rough is fine. You can change it any time. | kg / cm | st / ft | − | cm | + | − | kg | + | Next | ‹ Back | Estimates for healthy adults, not medical advice. If you're pregnant, have a medical condition or a history of disordered eating, speak to your GP first."
+  },
+  {
+   "t": 4.04,
+   "what": "tapped [data-act=\"obq\"][data-val=\"3\"]",
+   "onScreen": "gramwise | ™ | Try Pro | About you | Question 4 of 5. Takes 30 seconds. | How active are you? | Think about a normal week. | 🪑 Desk job, not training yet | 🪑 Desk job, train 1 to 3 times a week | 🚶 Desk job, but I walk a lot (10k+ steps a day) | 🚶 Fairly active, train 3 to 5 times a week | 🏃 On my feet all day or train 6+ times a week | 🏅 Athlete: hard training most days, 10+ hours a week | ‹ Back | Estimates for healthy adults, not medical advice. If you're pregnant, have a medical condition or a history of disordered eating, speak to your GP first."
+  },
+  {
+   "t": 5.17,
+   "what": "tapped [data-field=\"activity\"][data-val=\"moderate\"]",
+   "onScreen": "gramwise | ™ | Try Pro | About you | Question 5 of 5. Takes 30 seconds. | What are you aiming for? | Pick all that apply. | Lose fat | Build muscle | Maintain | Recomp | Performance | Goal weight (kg) | optional | Work out my targets | ‹ Back | Estimates for healthy adults, not medical advice. If you're pregnant, have a medical condition or a history of disordered eating, speak to your GP first."
+  },
+  {
+   "t": 5.96,
+   "what": "tapped [data-act=\"ob-goal\"][data-val=\"build\"]",
+   "onScreen": "gramwise | ™ | Try Pro | About you | Question 5 of 5. Takes 30 seconds. | What are you aiming for? | Pick all that apply. | Lose fat | Build muscle | Maintain | Recomp | Performance | Goal weight (kg) | optional | Work out my targets | ‹ Back | Estimates for healthy adults, not medical advice. If you're pregnant, have a medical condition or a history of disordered eating, speak to your GP first."
+  },
+  {
+   "t": 6.83,
+   "what": "tapped [data-act=\"ob-goal\"][data-val=\"lose\"]",
+   "onScreen": "gramwise | ™ | Try Pro | About you | Question 5 of 5. Takes 30 seconds. | What are you aiming for? | Pick all that apply. | Lose fat | Build muscle | Maintain | Recomp | Performance | Work out my targets | ‹ Back | Estimates for healthy adults, not medical advice. If you're pregnant, have a medical condition or a history of disordered eating, speak to your GP first."
+  },
+  {
+   "t": 9.04,
+   "what": "tapped [data-act=\"calc\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Your week | How you eat and cook. | 3030 kcal, 160g protein | Change | How do you want to use Gramwise? | Plan my meals | A week of meals and a priced list | Just track | Log what you eat, scan barcodes | Both | Plan the week, track the extras | Your week | Meals a day | 1 | 2 | 3 | 4 | 5 | 6 | Breakfast, lunch and dinner | How do you like to cook? | Batch cook | Cook fresh"
+  }
+ ]
+}

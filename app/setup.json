@@ -1,0 +1,68 @@
+{
+ "clip": "setup",
+ "seconds": 10.46,
+ "date": "2026-12-22",
+ "site": "v112",
+ "steps": [
+  {
+   "t": 0,
+   "what": "start",
+   "onScreen": "gramwise | ™ | Try Pro | Training | So we can fuel your sessions properly. | Training | Which days do you train? | M | T | W | T | F | S | S | Pick your training days and we'll add fuel around your sessions. Skip this if you don't train. | I work shifts | Meals labelled around your shift | ‹ Back | Next"
+  },
+  {
+   "t": 1.17,
+   "what": "tapped [data-act=\"train-day\"][data-val=\"1\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Training | So we can fuel your sessions properly. | Training | Which days do you train? | M | T | W | T | F | S | S | Set each day up below. You can add more than one activity to a day. | Monday | ✕ | + Add another activity | 💡 Training for an event? Add the | Performance | goal to load carbs on training days. | I work shifts | Meals labelled around your shift | ‹ Back | Next"
+  },
+  {
+   "t": 1.92,
+   "what": "tapped [data-act=\"train-day\"][data-val=\"3\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Training | So we can fuel your sessions properly. | Training | Which days do you train? | M | T | W | T | F | S | S | Set each day up below. You can add more than one activity to a day. | Monday | Copy to all days | ✕ | + Add another activity | Wednesday | Copy to all days | ✕ | + Add another activity | 💡 Training for an event? Add the | Performance | goal to load carbs on training days."
+  },
+  {
+   "t": 2.67,
+   "what": "tapped [data-act=\"train-day\"][data-val=\"5\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Training | So we can fuel your sessions properly. | Training | Which days do you train? | M | T | W | T | F | S | S | Set each day up below. You can add more than one activity to a day. | Monday | Copy to all days | ✕ | + Add another activity | Wednesday | Copy to all days | ✕ | + Add another activity | Friday | Copy to all days"
+  },
+  {
+   "t": 3.17,
+   "what": "scrolled",
+   "onScreen": "Monday | Copy to all days | ✕ | + Add another activity | Wednesday | Copy to all days | ✕ | + Add another activity | Friday | Copy to all days | ✕ | + Add another activity | 💡 Training for an event? Add the | Performance | goal to load carbs on training days. | I work shifts | Meals labelled around your shift | ‹ Back | Next"
+  },
+  {
+   "t": 4.29,
+   "what": "tapped [data-act=\"step\"][data-val=\"2\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Shopping | Where you shop and how much you want to spend. | Shopping | How much do you want to spend? | Cheap | Budget staples | Normal | Good balance | Treat | Steak, salmon, prawns | Your food budget, a week | £ | Slide, or tap the number to type it | £10 | Cheapest for your targets: about £28 at Aldi | £65 | A good mix of meals and brands. | For 2,400 kcal and 180g protein, the cheapest week is about | £28 | at Aldi."
+  },
+  {
+   "t": 4.88,
+   "what": "scrolled",
+   "onScreen": "How much do you want to spend? | Cheap | Budget staples | Normal | Good balance | Treat | Steak, salmon, prawns | Your food budget, a week | £ | Slide, or tap the number to type it | £10 | Cheapest for your targets: about £28 at Aldi | £65 | A good mix of meals and brands. | For 2,400 kcal and 180g protein, the cheapest week is about | £28 | at Aldi. | Shops near you | Aldi | Lidl | Asda | Tesco | Sainsbury's | Morrisons | Iceland | Co-op | Ocado | Waitrose | M&S | Supermarket names are trade marks of their owners. Gramwise isn't linked to or endorsed by any supermarket or by Which?. | Got food to use up?"
+  },
+  {
+   "t": 6.63,
+   "what": "scrolled",
+   "onScreen": "Your food budget, a week | £ | Slide, or tap the number to type it | £10 | Cheapest for your targets: about £28 at Aldi | £65 | A good mix of meals and brands. | For 2,400 kcal and 180g protein, the cheapest week is about | £28 | at Aldi. | Shops near you | Aldi | Lidl | Asda | Tesco | Sainsbury's | Morrisons | Iceland | Co-op | Ocado | Waitrose | M&S | Supermarket names are trade marks of their owners. Gramwise isn't linked to or endorsed by any supermarket or by Which?. | Got food to use up? | Add | We'll pick meals that use them and leave them off your shopping bill. | Loyalty card? | Yes, Clubcard | No"
+  },
+  {
+   "t": 7.42,
+   "what": "tapped [data-field=\"shops\"][data-val=\"tesco\"]",
+   "onScreen": "Your food budget, a week | £ | Slide, or tap the number to type it | £10 | Cheapest for your targets: about £28 at Aldi | £65 | A good mix of meals and brands. | For 2,400 kcal and 180g protein, the cheapest week is about | £28 | at Aldi. | Shops near you | Aldi | Lidl | Asda | Tesco | Sainsbury's | Morrisons | Iceland | Co-op | Ocado | Waitrose | M&S | Supermarket names are trade marks of their owners. Gramwise isn't linked to or endorsed by any supermarket or by Which?. | Got food to use up? | Add | We'll pick meals that use them and leave them off your shopping bill. | Your week: about 2,400 kcal and 180g protein a day, from about | £28 | at Aldi"
+  },
+  {
+   "t": 8.46,
+   "what": "tapped [data-field=\"shops\"][data-val=\"ms\"]",
+   "onScreen": "Your food budget, a week | £ | Slide, or tap the number to type it | £10 | Cheapest for your targets: about £28 at Aldi | £65 | A good mix of meals and brands. | For 2,400 kcal and 180g protein, the cheapest week is about | £28 | at Aldi. | Shops near you | Aldi | Lidl | Asda | Tesco | Sainsbury's | Morrisons | Iceland | Co-op | Ocado | Waitrose | M&S | Supermarket names are trade marks of their owners. Gramwise isn't linked to or endorsed by any supermarket or by Which?. | Got food to use up? | Add | We'll pick meals that use them and leave them off your shopping bill. | Your week: about 2,400 kcal and 180g protein a day, from about | £28 | at Aldi"
+  },
+  {
+   "t": 9.04,
+   "what": "scrolled",
+   "onScreen": "Slide, or tap the number to type it | £10 | Cheapest for your targets: about £28 at Aldi | £65 | A good mix of meals and brands. | For 2,400 kcal and 180g protein, the cheapest week is about | £28 | at Aldi. | Shops near you | Aldi | Lidl | Asda | Tesco | Sainsbury's | Morrisons | Iceland | Co-op | Ocado | Waitrose | M&S | Supermarket names are trade marks of their owners. Gramwise isn't linked to or endorsed by any supermarket or by Which?. | Got food to use up? | Add | We'll pick meals that use them and leave them off your shopping bill. | Your week: about 2,400 kcal and 180g protein a day, from about | £28 | at Aldi | ‹ Back | Next"
+  },
+  {
+   "t": 10.46,
+   "what": "tapped [data-act=\"step\"][data-val=\"3\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Food rules | So every meal is one you can actually eat. | Food rules | Diet | Eat anything | Halal / no pork | No red meat | Pescatarian | Vegetarian | Vegan | Allergies and intolerances | Gluten | Milk | Eggs | Fish | Crustaceans (prawns, crab) | Molluscs (mussels, squid) | Peanuts | Tree nuts | Soya | Sesame | Celery | Mustard | Lupin | Sulphites | Our filters cover the UK's 14 main allergens, based on the usual ingredients of common UK versions of each food. Brands differ and we can't see \"may contain\" warnings, so if your allergy is severe, check every label."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "clip": "shops",
+ "seconds": 7.17,
+ "date": "2026-12-22",
+ "site": "v112",
+ "steps": [
+  {
+   "t": 0,
+   "what": "start",
+   "onScreen": "gramwise | ™ | Try Pro | Shopping list | 0 of 24 in the basket | Your shop this week | £44.56 | about, at Aldi | Prices are estimates and may vary in store. | Lowest estimate | Aldi | £44.56 | checked 14 Dec | Lidl | £45.00 | checked Nov | Tesco | £50.19 | checked 14 Dec | Sainsbury's | £52.42 | checked 14 Dec | M&S | £64.41 | checked 14 Dec | Pro could take about £2.44 off this week's shop | by splitting your list between Aldi and Tesco instead of Aldi alone. If your weeks are like this one, that's about £10.57 a month, more than Pro costs. | Worked out from your own list. Prices are estimates and may vary in store. | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 2.54,
+   "what": "tapped [data-act=\"shop\"][data-val=\"tesco\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Shopping list | 0 of 24 in the basket | Your shop this week | £50.19 | about, at Tesco | Prices are estimates and may vary in store. | Lowest estimate | Aldi | £44.56 | checked 14 Dec | Lidl | £45.00 | checked Nov | Tesco | £50.19 | checked 14 Dec | Sainsbury's | £52.42 | checked 14 Dec | M&S | £64.41 | checked 14 Dec | Pro could take about £2.44 off this week's shop | by splitting your list between Aldi and Tesco instead of Aldi alone. If your weeks are like this one, that's about £10.57 a month, more than Pro costs. | Worked out from your own list. Prices are estimates and may vary in store. | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 4.08,
+   "what": "tapped [data-act=\"shop\"][data-val=\"sainsburys\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Shopping list | 0 of 24 in the basket | Your shop this week | £52.42 | about, at Sainsbury's | Prices are estimates and may vary in store. | Lowest estimate | Aldi | £44.56 | checked 14 Dec | Lidl | £45.00 | checked Nov | Tesco | £50.19 | checked 14 Dec | Sainsbury's | £52.42 | checked 14 Dec | M&S | £64.41 | checked 14 Dec | Pro could take about £2.44 off this week's shop | by splitting your list between Aldi and Tesco instead of Aldi alone. If your weeks are like this one, that's about £10.57 a month, more than Pro costs. | Worked out from your own list. Prices are estimates and may vary in store. | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 5.63,
+   "what": "tapped [data-act=\"shop\"][data-val=\"ms\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Shopping list | 0 of 24 in the basket | Your shop this week | £64.41 | about, at M&S | Prices are estimates and may vary in store. | Lowest estimate | Aldi | £44.56 | checked 14 Dec | Lidl | £45.00 | checked Nov | Tesco | £50.19 | checked 14 Dec | Sainsbury's | £52.42 | checked 14 Dec | M&S | £64.41 | checked 14 Dec | Pro could take about £2.44 off this week's shop | by splitting your list between Aldi and Tesco instead of Aldi alone. If your weeks are like this one, that's about £10.57 a month, more than Pro costs. | Worked out from your own list. Prices are estimates and may vary in store. | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 7.17,
+   "what": "tapped [data-act=\"shop\"][data-val=\"aldi\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Shopping list | 0 of 24 in the basket | Your shop this week | £44.56 | about, at Aldi | Prices are estimates and may vary in store. | Lowest estimate | Aldi | £44.56 | checked 14 Dec | Lidl | £45.00 | checked Nov | Tesco | £50.19 | checked 14 Dec | Sainsbury's | £52.42 | checked 14 Dec | M&S | £64.41 | checked 14 Dec | Pro could take about £2.44 off this week's shop | by splitting your list between Aldi and Tesco instead of Aldi alone. If your weeks are like this one, that's about £10.57 a month, more than Pro costs. | Worked out from your own list. Prices are estimates and may vary in store. | Today | Meals | Ask | Diary | Shopping"
+  }
+ ]
+}

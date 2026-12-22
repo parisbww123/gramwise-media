@@ -1,0 +1,33 @@
+{
+ "clip": "hide",
+ "seconds": 7.04,
+ "date": "2026-12-22",
+ "site": "v112",
+ "steps": [
+  {
+   "t": 0,
+   "what": "start",
+   "onScreen": "gramwise | ™ | Try Pro | Today | Tuesday 22 December | Plenty left today. | 1,071 | kcal left of 2,400 | Protein | 99 | /180g | Carbs | 144 | /259g | Fat | 38 | /66g | Fibre | 18g | / 30g | Next up | Chicken and tomato pasta | Dinner · 912 kcal · 78g protein | Ate it | See meal | Scan | Search | Recent | Quick add | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 2.83,
+   "what": "tapped [data-act=\"hide-nums\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Today | Tuesday 22 December | Plenty left today. | 2 | things logged today | Protein | Carbs | Fat | Fibre | Next up | Chicken and tomato pasta | Dinner | Ate it | See meal | Scan | Search | Recent | Quick add | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 3.92,
+   "what": "scrolled",
+   "onScreen": "things logged today | Protein | Carbs | Fat | Fibre | Next up | Chicken and tomato pasta | Dinner | Ate it | See meal | Scan | Search | Recent | Quick add | What's in free Gramwise | Free plans now include 10 meal swaps and 3 fresh weeks of meals each week. Changing your targets or details is always free, and so is everything else you use now. Pro has no limits. | Got it | See Pro | © 2026 Gramwise | Terms | Privacy | Log in | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 5.42,
+   "what": "scrolled",
+   "onScreen": "gramwise | ™ | Try Pro | Today | Tuesday 22 December | Plenty left today. | 2 | things logged today | Protein | Carbs | Fat | Fibre | Next up | Chicken and tomato pasta | Dinner | Ate it | See meal | Scan | Search | Recent | Quick add | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 7.04,
+   "what": "tapped [data-act=\"hide-nums\"]",
+   "onScreen": "gramwise | ™ | Try Pro | Today | Tuesday 22 December | Plenty left today. | 1,071 | kcal left of 2,400 | Protein | 99 | /180g | Carbs | 144 | /259g | Fat | 38 | /66g | Fibre | 18g | / 30g | Next up | Chicken and tomato pasta | Dinner · 912 kcal · 78g protein | Ate it | See meal | Scan | Search | Recent | Quick add | Today | Meals | Ask | Diary | Shopping"
+  }
+ ]
+}

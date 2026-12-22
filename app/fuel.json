@@ -1,0 +1,28 @@
+{
+ "clip": "fuel",
+ "seconds": 7.08,
+ "date": "2026-12-22",
+ "site": "v112",
+ "steps": [
+  {
+   "t": 0,
+   "what": "start",
+   "onScreen": "All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | Aldi, 7 days | £43.41 | £1.59 under budget | £6.20 a day › | Training day | Strength 60 min, extra carbs | 3072 | / 3064 kcal | 175g | / 160g protein | 444g | / 462g carbs | 63g | / 64g fat | 36g fibre | / 30g | Breakfast | 5 min | Peanut butter and jam porridge | 634 | kcal | 34g | protein | About £0.57 | Recipe | Porridge oats | 85g | Semi-skimmed milk | 355ml | Peanut butter | 9g | Strawberry jam | 19g | Whey protein powder | 12g | (½ scoop) | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 3.46,
+   "what": "tapped [data-act=\"day\"][data-val=\"1\"]",
+   "onScreen": "All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | Aldi, 7 days | £43.41 | £1.59 under budget | £6.20 a day › | Rest day | Lighter on carbs | 2695 | / 2704 kcal | 168g | / 160g protein | 351g | / 372g carbs | 62g | / 64g fat | 34g fibre | / 30g | Breakfast | 5 min | Berry protein porridge | 758 | kcal | 44g | protein | About £1.32 | Recipe | Porridge oats | 110g | Semi-skimmed milk | 410ml | Whey protein powder | 20g | (½ scoop) | Frozen mixed berries | 150g | 102g | carbs | 17g | fat | 15g | fibre | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 5.08,
+   "what": "tapped [data-act=\"day\"][data-val=\"0\"]",
+   "onScreen": "All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | Aldi, 7 days | £43.41 | £1.59 under budget | £6.20 a day › | Training day | Strength 60 min, extra carbs | 3072 | / 3064 kcal | 175g | / 160g protein | 444g | / 462g carbs | 63g | / 64g fat | 36g fibre | / 30g | Breakfast | 5 min | Peanut butter and jam porridge | 634 | kcal | 34g | protein | About £0.57 | Recipe | Porridge oats | 85g | Semi-skimmed milk | 355ml | Peanut butter | 9g | Strawberry jam | 19g | Whey protein powder | 12g | (½ scoop) | Today | Meals | Ask | Diary | Shopping"
+  },
+  {
+   "t": 6.29,
+   "what": "scrolled",
+   "onScreen": "All | Week | Tue | 22 | Wed | 23 | Thu | 24 | Fri | 25 | Sat | 26 | Sun | 27 | Mon | 28 | 36g fibre | / 30g | Breakfast | 5 min | Peanut butter and jam porridge | 634 | kcal | 34g | protein | About £0.57 | Recipe | Porridge oats | 85g | Semi-skimmed milk | 355ml | Peanut butter | 9g | Strawberry jam | 19g | Whey protein powder | 12g | (½ scoop) | 82g | carbs | 18g | fat | 8g | fibre | Method | Microwave the oats and milk for 2 to 3 minutes. | Stir in the protein powder once it's cooled for a minute. | Swirl the peanut butter and jam through the top. Tastes like a PB and J sandwich. | Cook this | Ate it | Swap | Lunch | 20 min | batch ×4 | Chicken and tomato pasta | 724 | kcal | 47g | protein | About £1.18 | Recipe | Today | Meals | Ask | Diary | Shopping"
+  }
+ ]
+}
